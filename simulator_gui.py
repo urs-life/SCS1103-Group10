@@ -2,6 +2,7 @@
 Needs simulator.py in the same folder. Run: python simulator_gui.py"""
 import simulator as sim
 METHOD_LABELS = {"Journaled": "journaling", "Direct": "no-journaling"}
+METHOD_LABELS = {"Journaling": "journaling", "No journaling": "no-journaling"}
 BLOCK_CHARS = 6      # characters stored per simulated block
 MAX_CHARS = 48       # longest text allowed (8 blocks)
 BG = "#101820"
@@ -127,7 +128,7 @@ def main():
     disk = {}                      # file name -> text stored on the simulated disk
     state = {"name": None}
     root = tk.Tk()
-    root.title("CrashLab | File Save Simulator")
+    root.title("Power-Cut File Save Simulator")
     root.geometry("840x%d" % min(740, root.winfo_screenheight() - 80))
     root.minsize(780, 560)
     root.configure(bg=BG)
@@ -143,7 +144,8 @@ def main():
     root.bind_all("<MouseWheel>", lambda e: canvas.yview_scroll(int(-e.delta / 120), "units"))
     root.bind_all("<Button-4>", lambda e: canvas.yview_scroll(-1, "units"))
     root.bind_all("<Button-5>", lambda e: canvas.yview_scroll(1, "units"))
-    tk.Label(body, text="CRASHLAB", bg=BG, fg=GREEN, font=("Segoe UI", 10, "bold")).pack(pady=(14, 2))
+    tk.Label(body, text="POWER-CUT FILE SAVE SIMULATOR", bg=BG, fg=GREEN,
+             font=("Segoe UI", 10, "bold")).pack(pady=(14, 2))
     tk.Label(body, text="What survives a sudden power cut?", bg=BG, fg="white",
              font=("Segoe UI", 18, "bold")).pack(pady=(0, 10))
     def entry(parent, var, width):
