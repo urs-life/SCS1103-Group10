@@ -17,7 +17,7 @@
 | Daniel A Nyamusoro| N02641231X | Anoe-thaDev | Designer |
 | Manduna N Loreen | N02643308W | neuralink00 | Testing|
 | Assam Hassan| N02655071E | Hassan-Assam | Presenter|
-| Member 14| To be filled | To be filled | To be filled |
+| Jonathan Machisa| N02644393R| jones100-creator| Presenter|
 | Member 15| To be filled | To be filled | To be filled |
 
 
