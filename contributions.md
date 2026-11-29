@@ -12,7 +12,7 @@
 | Russell T Machingura| N02640247R| weez-da-real | Presenter |
 | Mhande Tungamirai| N02644018P| maxwell-2005|  Research|
 | Kabheki Ratidzai E| N02641287W | MsTee-3352 | Build |
-| Muzhinji Tapiwanashe| N02646931X | Nashe-OnGit | Buil | 
+| Muzhinji Tapiwanashe| N02646931X | Nashe-OnGit | Build | 
 | Tawanda M Chidembo| N02654074M | chtawanda | Research|
 | Daniel A Nyamusoro| N02641231X | Anoe-thaDev | Designer |
 | Manduna N Loreen | N02643308W | neuralink00 | Testing|
